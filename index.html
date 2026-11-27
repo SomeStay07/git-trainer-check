@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Проверка доступности</title>
+<style>body{font:18px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;max-width:560px;margin:40px auto;padding:0 16px}b{font-size:22px}.ok{color:#2EA44F}.bad{color:#E0473C}</style>
+</head><body>
+<h1>Проверка доступности</h1>
+<p>1. Эта страница открылась: <b class="ok">да</b></p>
+<p>2. Большой файл (около 200 КБ): <b id="big" class="bad">не загрузился</b></p>
+<p id="t"></p>
+<p>Если в пункте 2 через 20 секунд всё ещё "не загрузился", сеть режет крупные файлы.</p>
+<script>var t0=Date.now();</script>
+<script src="big.js"></script>
+<script>document.getElementById('t').textContent='Время загрузки: '+((Date.now()-t0)/1000).toFixed(1)+' с';</script>
+</body></html>
